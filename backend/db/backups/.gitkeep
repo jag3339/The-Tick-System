@@ -1,0 +1,3 @@
+# This directory is for PostgreSQL database backups
+# The .gitkeep file ensures this directory is tracked in git
+# Actual backup files should be excluded from version control via .gitignore

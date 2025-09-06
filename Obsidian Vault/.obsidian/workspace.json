@@ -1,0 +1,194 @@
+{
+  "main": {
+    "id": "3c3625017e195573",
+    "type": "split",
+    "children": [
+      {
+        "id": "8538637ca25be2fa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "31e5b60517b4e0a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "What Claude Did for Backend Implementation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What Claude Did for Backend Implementation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "763db197e0586932",
+    "type": "split",
+    "children": [
+      {
+        "id": "324cad505aa8f6d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9fd84f6cfdab0f77",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0671d04ab3adf0e3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f58336807032748b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7b7976140c4fdc1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b82dd34e438729a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4d18cc2368e4c8e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "61dced92b29923d1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "57714d05aae52f9f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e1c952dfc6d3bb58",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "31e5b60517b4e0a6",
+  "lastOpenFiles": [
+    "What Claude Did for Backend Implementation.md",
+    "What Claude Did for Backend Implementation.md.tmp.12759.1757126336931",
+    "Untitled.canvas",
+    "Untitled.base",
+    "2025-08-31.md",
+    "Untitled 1.canvas",
+    "Crown Eclipse Index.md",
+    "Guns.md",
+    "Hybrid stats.md",
+    "Database Tables.md",
+    "What Claude Did.md",
+    "Sample Data Tables.md",
+    "Sample Data Tables.md.tmp.37854.1756346862287",
+    "Sample Data Tables.md.tmp.37854.1756346853930",
+    "What Claude Did.md.tmp.37854.1756346839899",
+    "Sample Data Tables.md.tmp.37854.1756346835571",
+    "Database Tables.md.tmp.37854.1756346830834",
+    "Sample Stat Blocks.md.tmp.37854.1756346825579",
+    "Tick System Stats.md.tmp.37854.1756346817142",
+    "Tick System Stats.md.tmp.37854.1756346809593",
+    "Sample Stat Blocks.md",
+    "Tick System Stats.md"
+  ]
+}
